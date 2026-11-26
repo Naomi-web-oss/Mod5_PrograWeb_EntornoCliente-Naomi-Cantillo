@@ -5,7 +5,7 @@ const taller = [
   { nombre: "Panaderìa · Masa madre", precio: 95000 },
   { nombre: "Panaderia · Bollerìa", precio: 88000 },
   { nombre: "Reposterìa · Tartas", precio: 82000 },
-  { nombre: "Reposterìa · Decoraciòn", precio: 58000 },
+  { nombre: "Ñeposterìa · Decoraciòn", precio: 58000 },
 ];
 suma = 0; //Acumulador.
 caros = 0; //Contador.
