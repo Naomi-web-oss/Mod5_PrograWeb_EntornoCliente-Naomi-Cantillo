@@ -512,9 +512,9 @@ Archivos: (UA1/S03/horario/js/horarios.js) · (luz-clara/js/ficha.js) · (casa-t
 
 | #   | Expresión                         | Mi predicción | Lo que mostró la consola |
 | --- | --------------------------------- | ------------- | ------------------------ |
-| 1   | `Math.round(2.5)`                 |               |                          |
-| 2   | `Math.floor(9.99)`                |               |                          |
-| 3   | `"Luz".length`                    |               |                          |
+| 1   | `Math.round(2.5)`                 | 2             |                          |
+| 2   | `Math.floor(9.99)`                | 9             |                          |
+| 3   | `"Luz".length`                    | "CASA"        |                          |
 | 4   | `"casa".toUpperCase()`            |               |                          |
 | 5   | `parseInt("12.9 horas")`          |               |                          |
 | 6   | `Number("doce")`                  |               |                          |
@@ -592,6 +592,173 @@ Archivos: (UA1/S03/horario/js/horarios.js) · (luz-clara/js/ficha.js) · (casa-t
 | Recorro un vector con for y con for...of.           |     |        |
 | Leo una matriz con [fila][columna].                 |     |        |
 | Leo los datos de un vector de objetos con el punto. |     |        |
+
+</details>
+<details>
+<summary>▼<b>Clase 08 · 24/11/2026 · Funciones</b></summary>
+
+**¿Qué muestra?** (prediga y luego compruebe en la consola)
+
+| #   | Código                                                 | Mi predicción    | Comprobado |
+| --- | ------------------------------------------------------ | ---------------- | ---------- |
+| 1   | `let a = 1; function f() { let a = 2; return a; } f()` | 2                |            |
+| 2   | `(después de lo anterior) a`                           | a = 1            |            |
+| 3   | `function g() { let b = 5; } g(); b`                   | Reference Error  |            |
+| 4   | `const doble = (n) => n * 2; doble(4)`                 | 8                |            |
+| 5   | `[1, 2, 3].map((n) => n * 10).join(", ")`              | "10, 20, 30"     |            |
+| 6   | `[5, 8, 2].filter((n) => n > 4).length`                | 2                |            |
+| 7   | `const s = (x, y) => x + y; s(2)`                      | Error indefinido |            |
+
+**Autoevaluación**
+
+| Indicador                                      | Sí  | Aún no |
+| ---------------------------------------------- | --- | ------ |
+| Declaro una función y la llamo con argumentos. |     |        |
+| Uso return y entiendo qué pasa si falta.       |     |        |
+| Escribo una función flecha.                    |     |        |
+| Valido los parámetros antes de calcular.       |     |        |
+| Distingo una variable global de una local.     |     |        |
+| Uso forEach, map y filter con un callback.     |     |        |
+| Reconozco un closure y predigo su salida.      |     |        |
+
+</details>
+<details>
+<summary>▼<b>Clase 09 · 25/11/2026 · Repaso guiado, objetos y clases</b></summary>
+
+**Problema → ventaja** (complete con sus palabras)
+
+| Herramienta       | ¿Qué problema resuelve? | ¿Qué ventaja trae? |
+| ----------------- | ----------------------- | ------------------ |
+| Vector            |                         |                    |
+| Vector de objetos |                         |                    |
+| Función           |                         |                    |
+| forEach           |                         |                    |
+| map               |                         |                    |
+| filter            |                         |                    |
+| Clase             |                         |                    |
+
+**¿Qué muestra?** (prediga y luego compruebe en la consola)
+
+| #   | Código                                                                                       | Mi predicción | Comprobado |
+| --- | -------------------------------------------------------------------------------------------- | ------------- | ---------- |
+| 1   | `[3, 8, 1].map((n) => n * 2)`                                                                |               |            |
+| 2   | `[3, 8, 1].filter((n) => n > 2)`                                                             |               |            |
+| 3   | `const r = [3, 8, 1].forEach((n) => n * 2); r`                                               |               |            |
+| 4   | `[3, 8, 1].filter((n) => n > 5).map((n) => n + 1)`                                           |               |            |
+| 5   | `class A { constructor(n) { this.n = n; } doble() { return this.n * 2; } } new A(4).doble()` |               |            |
+| 6   | `const o = { n: 1 }; o.m`                                                                    |               |            |
+
+**Autoevaluación**
+
+| Indicador                                                                 | Sí  | Aún no |
+| ------------------------------------------------------------------------- | --- | ------ |
+| Explico por qué usar un vector de objetos en lugar de vectores paralelos. |     |        |
+| Elijo entre for, for...of y forEach y explico por qué.                    |     |        |
+| Reescribo un for + push con map y un for + if + push con filter.          |     |        |
+| Creo un objeto con propiedades y un método.                               |     |        |
+| Declaro una clase con constructor y la uso con new.                       |     |        |
+| Explico qué hace el modelo, la vista y el controlador.                    |     |        |
+
+</details>
+<details>
+<summary>▼<b>Clase 10 · 26/11/2026 · El DOM: árbol de nodos y selectores</b></summary>
+
+**El árbol de UA2/S10/arbol/index.html** (complete con ├─ y └─)
+
+```text
+body
+├─
+```
+
+**¿Qué muestra?** (UA2/S10/predice: prediga y luego compruebe)
+
+| #   | Código                                                      | Mi predicción | Comprobado |
+| --- | ----------------------------------------------------------- | ------------- | ---------- |
+| 1   | `document.getElementById("titulo").textContent`             |               |            |
+| 2   | `document.getElementsByClassName("plato").length`           |               |            |
+| 3   | `document.querySelector(".plato").textContent`              |               |            |
+| 4   | `document.querySelectorAll("li")[1].textContent`            |               |            |
+| 5   | `document.getElementById("precio").parentElement.tagName`   |               |            |
+| 6   | `p.textContent (después del innerHTML)`                     |               |            |
+| 7   | `document.getElementById("precio") (después del innerHTML)` |               |            |
+
+**Autoevaluación**
+
+| Indicador                                                      | Sí  | Aún no |
+| -------------------------------------------------------------- | --- | ------ |
+| Explico qué es el DOM y dibujo un árbol de nodos.              |     |        |
+| Busco un nodo por id y con querySelector.                      |     |        |
+| Busco varios por clase, etiqueta, name y con querySelectorAll. |     |        |
+| Distingo textContent de innerHTML.                             |     |        |
+| Creo un nodo y lo agrego con append.                           |     |        |
+| Cambio la vista de la miniaplicación sin tocar el modelo.      |     |        |
+
+</details>
+
+<details>
+<summary>▼<b>Clase 12 · 30/11/2026 · Eventos</b></summary>
+
+**¿Qué pasa?** (prediga y luego compruebe en su sitio)
+
+| #   | Situación                                                         | Mi predicción | Comprobado |
+| --- | ----------------------------------------------------------------- | ------------- | ---------- |
+| 1   | `boton.addEventListener("click", avisar())`                       |               |            |
+| 2   | `boton.addEventListener("onclick", avisar)`                       |               |            |
+| 3   | `form.addEventListener("submit", () => { … }) sin preventDefault` |               |            |
+| 4   | `Doble clic en un título de clic.js`                              |               |            |
+| 5   | `"7" + 1 al leer personas sin Number`                             |               |            |
+
+**Autoevaluación**
+
+| Indicador                                                      | Sí  | Aún no |
+| -------------------------------------------------------------- | --- | ------ |
+| Registro un evento con addEventListener.                       |     |        |
+| Uso el objeto evento (type, target, key) y preventDefault.     |     |        |
+| Uso eventos de mouse: click, dblclick, mouseover, mouseout.    |     |        |
+| Uso eventos de teclado: keydown y keyup.                       |     |        |
+| Uso input, change y submit en un formulario.                   |     |        |
+| Conecto un formulario con el controlador de la miniaplicación. |     |        |
+
+</details>
+
+CÓMO USAR ESTE BLOQUE (Clase 13)
+
+1. Abra el README.md de la carpeta principal del repositorio
+   (Mod5_PrograWeb_EntornoCliente-Nombre/README.md). Es el único README.
+2. Busque la sección «📝 Respuestas de las prácticas».
+3. Busque el aviso «📌 AQUÍ SE PEGAN LOS BLOQUES NUEVOS».
+   Si no lo tiene, ubíquese debajo del último </details> de esa sección,
+   antes de la línea --- que la cierra.
+4. Pegue ARRIBA de ese aviso todo lo que sigue a este comentario:
+   desde <details> hasta </details>. El aviso queda debajo, listo para la próxima clase.
+5. Deje una línea en blanco antes y después del bloque.
+6. Revise con Ctrl+Shift+V que las tablas se vean bien y guarde.
+   -->
+
+<details>
+<summary>▼<b>Clase 13 · 02/12/2026 · Estilos con JavaScript</b></summary>
+
+**¿Qué muestra?** (UA2/S13/predice: prediga y luego compruebe)
+
+| #   | Código                                                              | Mi predicción | Comprobado |
+| --- | ------------------------------------------------------------------- | ------------- | ---------- |
+| 1   | `c.style.color (el color viene del <style>)`                        |               |            |
+| 2   | `c.style.color después de c.style.color = "red"`                    |               |            |
+| 3   | `c.classList.toggle("activa") (no la tiene)`                        |               |            |
+| 4   | `c.classList.contains("activa")`                                    |               |            |
+| 5   | `c.classList.toggle("activa") otra vez`                             |               |            |
+| 6   | `c.className después de add("x") dos veces`                         |               |            |
+| 7   | `document.body.children.length después de c.style.display = "none"` |               |            |
+
+**Autoevaluación**
+
+| Indicador                                                   | Sí  | Aún no |
+| ----------------------------------------------------------- | --- | ------ |
+| Cambio propiedades de caja, texto, color y fondo con style. |     |        |
+| Oculto y muestro con display y muevo con position.          |     |        |
+| Uso classList.add, remove, toggle y contains.               |     |        |
+| Explico por qué conviene classList para los estados.        |     |        |
+| Uso transition en el CSS para animar un cambio de clase.    |     |        |
 
 </details>
 
