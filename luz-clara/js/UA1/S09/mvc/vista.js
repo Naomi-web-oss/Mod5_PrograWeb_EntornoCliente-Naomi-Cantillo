@@ -12,6 +12,16 @@ class VistaReservas {
     console.log(`Ingresos: ₡${monto.toLocalString("es-CR")}`);
   }
   error(texto) {
+    //Pintar de rojo el mensaje de error.
+    aviso.classList.add("aviso.error"); //S13 estilo por clase.
     console.error(texto); //Mensaje en rojo.
+  }
+  //NUEVO (S13) lo llame el CONTROLADOR en reservar() si el modelo acepto la reserva.
+  //Metodo nuevo lo llama el controlador para borrar el aviso si la reserva es valida.
+  limpiarAviso() {
+    const aviso = document.getElementById("aviso-reservas");
+    aviso.textContent = "";
+    //Quita el rojo y deja aspecto normal.
+    aviso.classList.remove("aviso-error");
   }
 }

@@ -1,14 +1,19 @@
 //controlador.js - CONTROLADOR:recibe la accion y coordina.
 class ControladorReservas {
   constructor(modelo, vista) {
+    //Recibe los objetos.
     this.modelo = modelo; //Guarda las dos partes en una propiedad.
     this.vista = vista;
   }
   reservar(cliente, servicio, precio) {
-    const nueva = new Reserva(cliente, servicio, precio); //Crea una instancia y usa 1 clase.
+    const nueva = new Reserva(cliente, servicio, precio); //Crea una instancia y usa la clase modelo.
     if (!this.modelo.agregar(nueva)) {
-      //! no logico invierte el boleano.
+      //! no logico, invierte el bolean.
       this.vista.error(`Precio invalido para ${cliente}`);
+      //S13 si no hubo error. validar la reserva.
+    } else {
+      //Borrar aviso anterior.
+      this.vista.limpiarAviso();
     }
   }
   actualizar() {
