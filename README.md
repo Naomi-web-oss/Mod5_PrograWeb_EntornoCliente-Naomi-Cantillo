@@ -627,15 +627,15 @@ Archivos: (UA1/S03/horario/js/horarios.js) · (luz-clara/js/ficha.js) · (casa-t
 
 **Problema → ventaja** (complete con sus palabras)
 
-| Herramienta       | ¿Qué problema resuelve? | ¿Qué ventaja trae? |
-| ----------------- | ----------------------- | ------------------ |
-| Vector            |                         |                    |
-| Vector de objetos |                         |                    |
-| Función           |                         |                    |
-| forEach           |                         |                    |
-| map               |                         |                    |
-| filter            |                         |                    |
-| Clase             |                         |                    |
+| Herramienta       | ¿Qué problema resuelve?                                           | ¿Qué ventaja trae?                            |
+| ----------------- | ----------------------------------------------------------------- | --------------------------------------------- |
+| Vector            | No tener que crear multiples variables                            | Poder recorrer el vector.                     |
+| Vector de objetos | la desincronizacion al manipular los atributos en el vector       | se quitan y colocan atributos sin romper nada |
+| Función           | No tener que modificar multiples operaciones.                     | Efectuar solamente un cambio.                 |
+| forEach           | Recibe una funcion y la aplica a cada elemento                    | separa recorrido y accion                     |
+| map               | Proceso que efectua los cambios o operaciones en una sola linea   | El original no cambia.                        |
+| filter            | filtrar mediante una condicion, sin utilizar if y otros elementos | solo se escribe la condicion                  |
+| Clase             | Un solo molde para varios objetos                                 | Cada objeto tiene sus propios datos           |
 
 **¿Qué muestra?** (prediga y luego compruebe en la consola)
 
