@@ -25,7 +25,7 @@ zonaCategorias.append(contadorFav);
 function contarFavoritas() {
   const n = document.querySelectorAll("#mosaico .pieza.favorita").length;
   contadorFav.textContent = `Favoritas: ${n} de ${figuras.length}`;
-  console.log(`Favoritas. ${n}`);
+  console.log(`Favoritas: ${n}`);
 }
 
 //Por medio de un clic agregamos y quitamos favoritas.
