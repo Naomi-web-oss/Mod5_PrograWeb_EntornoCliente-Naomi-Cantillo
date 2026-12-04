@@ -37,11 +37,16 @@ formulario.addEventListener("submit", (evento) => {
   reservas.reservar(cliente1, servicio, preciosTipo[tipo]);
   reservas.actualizar();
   // Deja el formulario vacío y borra la ayuda del precio
+  //guardar lo de controlador en localStorage.
+  reservas.guardar();
   formulario.reset();
   ayudaTipo.textContent = "";
 });
 
 //PARTE C: (S15) Al cargar la página recupere las reservas guardadas.
+//Dejar el formulario vacio.
+formulario.reset();
+ayudaTipo.textContent = "";
 if (reservas.cargar()) {
   reservas.actualizar();
   console.log("Reservas recuperadas de localStorage");
