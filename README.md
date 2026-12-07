@@ -510,28 +510,28 @@ Archivos: (UA1/S03/horario/js/horarios.js) · (luz-clara/js/ficha.js) · (casa-t
 
 **Predicciones**
 
-| #   | Expresión                         | Mi predicción | Lo que mostró la consola |
-| --- | --------------------------------- | ------------- | ------------------------ |
-| 1   | `Math.round(2.5)`                 | 2             |                          |
-| 2   | `Math.floor(9.99)`                | 9             |                          |
-| 3   | `"Luz".length`                    | "CASA"        |                          |
-| 4   | `"casa".toUpperCase()`            |               |                          |
-| 5   | `parseInt("12.9 horas")`          |               |                          |
-| 6   | `Number("doce")`                  |               |                          |
-| 7   | `(3.14159).toFixed(2)`            |               |                          |
-| 8   | `typeof (10).toString()`          |               |                          |
-| 9   | `new Date(2026, 0, 1).getMonth()` |               |                          |
-| 10  | <code>`2 + 3 = ${2 + 3}`</code>   |               |                          |
+| #   | Expresión                         | Mi predicción | Lo que mostró la consola                   |
+| --- | --------------------------------- | ------------- | ------------------------------------------ |
+| 1   | `Math.round(2.5)`                 | `2`           | `3`                                        |
+| 2   | `Math.floor(9.99)`                | `9`           | `9`                                        |
+| 3   | `"Luz".length`                    | `3`           | `3`                                        |
+| 4   | `"casa".toUpperCase()`            | `"CASA"`      | `CASA`                                     |
+| 5   | `parseInt("12.9 horas")`          | `12.9`        | `12`                                       |
+| 6   | `Number("doce")`                  | `NaN`         | `TypeError:Number (...) is not a function` |
+| 7   | `(3.14159).toFixed(2)`            | `3.14`        | `3.14`                                     |
+| 8   | `typeof (10).toString()`          | `string 10`   | `string`                                   |
+| 9   | `new Date(2026, 0, 1).getMonth()` | `1/0/2026`    | `0`                                        |
+| 10  | <code>`2 + 3 = ${2 + 3}`</code>   | `2 + 3`       | `5`                                        |
 
 **Autoevaluación**
 
 | Indicador                                               | Sí  | Aún no |
 | ------------------------------------------------------- | --- | ------ |
-| Uso métodos de Math (round, floor, ceil).               |     |        |
-| Limpio y transformo textos (trim, toUpperCase, length). |     |        |
-| Creo fechas recordando que los meses empiezan en 0.     |     |        |
-| Muestro montos en colones con Intl.                     |     |        |
-| Elijo entre Number, parseInt y parseFloat.              |     |        |
+| Uso métodos de Math (round, floor, ceil).               | X   |        |
+| Limpio y transformo textos (trim, toUpperCase, length). | X   |        |
+| Creo fechas recordando que los meses empiezan en 0.     | X   |        |
+| Muestro montos en colones con Intl.                     | X   |        |
+| Elijo entre Number, parseInt y parseFloat.              | X   |        |
 
 </details>
 
