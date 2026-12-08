@@ -3,7 +3,21 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Web worker · ¿Se congela la pàgina? · S17</title>
   </head>
-  <body></body>
+  <body>
+    <h1>¿Se congela la pàgina?</h1>
+    <p>
+      <label for="limite">Contar nùmeros primos hasta:</label>
+      <input type="button" id="limite" value="10000000">
+    </p>
+    <button type="button" id="sin-worker">Calcular SIN worker</button>
+    <button type="button" id="con-worker">Calcular CON worker</button>
+    </p>
+    <p id="resultado">Elije una opciòn.</p>
+    <hr>
+    <!--Para comprobar si la pàgina responde mientras calcula-->
+    <button type="button" id="contador">Clic aquì: 0</button>
+    <script src="principal.js"></script>
+  </body>
 </html>
