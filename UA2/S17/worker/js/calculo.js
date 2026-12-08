@@ -3,9 +3,7 @@
 
 //¿n es primo? Se prueba dividir entre 2,3,4... hasta la raìz de n.
 function esPrimo(n) {
-  if (n % d === 0) {
-    return false;
-  }
+  if (n % d === 0) return false;
   return n > 1;
 }
 
