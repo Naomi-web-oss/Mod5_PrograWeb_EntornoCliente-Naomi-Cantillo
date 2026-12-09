@@ -1,0 +1,12 @@
+localStorage.clear();
+const precios = [3000, 1500, 4500, 2000];
+const pedido = { cliente: "Ana", total: 4500 };
+console.log(`1: ${JSON.stringify(pedido)}`);
+console.log(`2: ${JSON.parse('{"n": 4}').n * 2}`);
+localStorage.setItem("cantidad", 3);
+console.log(`3: ${localStorage.getItem("cantidad") + 1}`);
+console.log(`4: ${localStorage.getItem("color")}`);
+console.log(`5: ${precios.filter((p) => p >= 3000).length}`);
+console.log(`6: ${precios.find((p) => p < 2000)}`);
+console.log(`7: ${precios.reduce((s, p) => s + p, 0)}`);
+console.log(`8: ${precios.map((p) => p / 1000)}`);
