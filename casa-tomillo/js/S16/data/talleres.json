@@ -1,0 +1,68 @@
+{
+  "matricula": 10000,
+
+  "talleres": [
+    {
+      "taller": "Cocina de la casa",
+      "nivel": "Inicial",
+      "dia": "Martes",
+      "sesiones": 4,
+      "precio": 68000,
+      "cupos": 3
+    },
+
+    {
+      "taller": "Cocina de la casa",
+      "nivel": "Intermedio",
+      "dia": "Jueves",
+      "sesiones": 4,
+      "precio": 72000,
+      "cupos": 0
+    },
+
+    {
+      "taller": "Panadería",
+      "nivel": "Masa madre",
+      "dia": "Miércoles",
+      "sesiones": 6,
+      "precio": 95000,
+      "cupos": 2
+    },
+
+    {
+      "taller": "Panadería",
+      "nivel": "Pan de campo",
+      "dia": "Viernes",
+      "sesiones": 4,
+      "precio": 70000,
+      "cupos": 5
+    },
+
+    {
+      "taller": "Panadería",
+      "nivel": "Bollería",
+      "dia": "Sábado",
+      "sesiones": 5,
+      "precio": 88000,
+      "cupos": 1
+    },
+
+    {
+      "taller": "Repostería",
+      "nivel": "Tartas",
+      "dia": "Martes",
+      "sesiones": 5,
+      "precio": 82000,
+      "cupos": 0
+    },
+
+    {
+      "taller": "Repostería",
+      "nivel": "Decoración",
+      "dia": "Sábado",
+      "sesiones": 3,
+      "precio": 58000,
+      "cupos": 4
+    }
+  ]
+}

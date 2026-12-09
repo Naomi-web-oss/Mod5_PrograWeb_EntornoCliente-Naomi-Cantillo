@@ -338,6 +338,22 @@
           <footer class="cita-autoria">Adriana Vargas · Diseñadora</footer>
         </blockquote>
       </section>
+     <!--S16: Catàlogo de servicios leido desde data/servicios.json--> 
+     <section id="catalogo" class="seccion">
+      <h2 class="seccion-titulo" >Catàlogo de Servicios</h2>
+      <p>
+        <label for="filtro">Mostrar: </label>
+        <select id="filtro">
+          <option value="todos">Todos</option>
+          <option value="retrato">Retrato</option>
+          <option value="producto">Productos</option>
+          <option value="evento">Eventos</option>
+        </select>
+      </p>
+      <ul id="lista-catalogo"></ul>
+      <p id="resumen-catalogo" class="estimado">Cargando servicios...</p>
+      </ul>
+     </section>
     </main>
 
     <!-- ═══════════════════════════════════════════════════════════
@@ -385,5 +401,7 @@
     <script src="js/S06/js/errores.js"></script>
     <script src="js/S10/dom.js"></script>
     <script src="js/S10/selectores.js"></script>-->
+    <!--S16: Catàlogo de servicios leido desde data/servicios.json-->
+    <script src="js/UA2/S16/data/catalogo.js"></script>
   </body>
 </html>
