@@ -773,6 +773,106 @@ body
 | Sé que asignar desde JS no dispara change y uso reset. |     |        |
 
 </details>
+<summary>▼<b>Clase 15 · 04/12/2026 · JSON y almacenamiento local</b></summary>
+
+**¿Qué muestra?** (UA2/S15/predice: prediga y luego compruebe)
+
+| #   | Código                                        | Mi predicción | Comprobado |
+| --- | --------------------------------------------- | ------------- | ---------- |
+| 1   | `JSON.stringify({ a: 1, b: "dos" })`          |               |            |
+| 2   | `typeof JSON.stringify(o)`                    |               |            |
+| 3   | `JSON.parse('{"x": 5}').x + 1`                |               |            |
+| 4   | `localStorage.getItem("n") + 1 (se guardó 7)` |               |            |
+| 5   | `Number(localStorage.getItem("n")) + 1`       |               |            |
+| 6   | `localStorage.getItem("nada")`                |               |            |
+| 7   | `JSON.stringify([1, "a", true])`              |               |            |
+
+**Autoevaluación**
+
+| Indicador                                                                | Sí  | Aún no |
+| ------------------------------------------------------------------------ | --- | ------ |
+| Escribo un JSON válido y lo reviso con un validador.                     |     |        |
+| Convierto objetos a texto con JSON.stringify y de vuelta con JSON.parse. |     |        |
+| Guardo y leo datos con setItem y getItem, revisando null.                |     |        |
+| Guardo un vector de objetos en localStorage con JSON.                    |     |        |
+| Explico la diferencia entre localStorage, sessionStorage y cookies.      |     |        |
+
+</details>
+<summary>▼<b>Clase 16 · 07/12/2026 · Servicios web y geolocalización</b></summary>
+
+**¿Qué muestra?** (UA2/S16/predice, con `const v = [5, 12, 8, 3];`)
+
+| #   | Código                            | Mi predicción | Comprobado |
+| --- | --------------------------------- | ------------- | ---------- |
+| 1   | `v.find((x) => x > 6)`            |               |            |
+| 2   | `v.filter((x) => x > 6)`          |               |            |
+| 3   | `v.map((x) => x * 2)`             |               |            |
+| 4   | `v.reduce((s, x) => s + x, 0)`    |               |            |
+| 5   | `v.find((x) => x > 20)`           |               |            |
+| 6   | `v.slice().sort((a, b) => a - b)` |               |            |
+| 7   | `v (después de la 6)`             |               |            |
+
+**Autoevaluación**
+
+| Indicador                                                                 | Sí  | Aún no |
+| ------------------------------------------------------------------------- | --- | ------ |
+| Elijo entre find, filter, map, reduce y sort según lo que quiero obtener. |     |        |
+| Encadeno métodos (filter + sort, filter + map).                           |     |        |
+| Leo un archivo JSON con fetch y uso los datos dentro de then.             |     |        |
+| Explico por qué la respuesta de fetch llega después.                      |     |        |
+| Pido la ubicación con getCurrentPosition y programo el error.             |     |        |
+
+</details>
+<summary>▼<b>Clase 17 · 08/12/2026 · Material de estudio (sin clase)</b></summary>
+
+**¿Qué muestra?** (UA2/S17/predice: prediga y luego compruebe)
+
+| #   | Código                                               | Mi predicción   | Comprobado |
+| --- | ---------------------------------------------------- | --------------- | ---------- |
+| 1   | `JSON.stringify(pedido)`                             |                 |            |
+| 2   | `JSON.parse('{"n": 4}').n * 2`                       |                 |            |
+| 3   | `localStorage.getItem("cantidad") + 1 (se guardó 3)` |                 |            |
+| 4   | `localStorage.getItem("color")`                      |                 |            |
+| 5   | `precios.filter((p) => p >= 3000).length`            | 3000, 45000, 2  |            |
+| 6   | `precios.find((p) => p < 2000)`                      |                 |            |
+| 7   | `precios.reduce((s, p) => s + p, 0)`                 |                 |            |
+| 8   | `precios.map((p) => p / 1000)`                       | 3, 1,5 , 4,5, 2 |            |
+
+**Autoevaluación**
+
+| Indicador                                                                 | Sí  | Aún no |
+| ------------------------------------------------------------------------- | --- | ------ |
+| Guardo y recupero un objeto en localStorage con JSON.                     |     |        |
+| Guardo la ubicación de la persona en localStorage.                        |     |        |
+| Leo un JSON con fetch y lo filtro, ordeno y sumo con métodos de vectores. |     |        |
+| Recuerdo la elección de un select con localStorage.                       |     |        |
+
+</details>
+<summary>▼<b>Clase 18 · 09/12/2026 · Web Workers y simulacro de la AC N.º 1</b></summary>
+
+**Simulacro de la AC N.º 1** (Lavacar Espuma Tica · carpeta `espuma-tica/`)
+
+| Requisito                        | Lo logré | Me faltó / Qué repaso |
+| -------------------------------- | -------- | --------------------- |
+| R1 Estructura, enlaces y commits |          |                       |
+| R2 Clase Registro                |          |                       |
+| R3 Catálogo con fetch            |          |                       |
+| R4 Filtro y resumen              |          |                       |
+| R5 Formulario                    |          |                       |
+| R6 Historial guardado            |          |                       |
+| R7 Ubicación guardada            |          |                       |
+| R8 Calidad del código            |          |                       |
+
+**Autoevaluación de Web Workers** (tema de la S18; no se evalúa en la AC N.º 1)
+
+| Indicador                                         | Sí  | Aún no |
+| ------------------------------------------------- | --- | ------ |
+| Creo un worker con new Worker.                    |     |        |
+| Envío y recibo datos con postMessage y onmessage. |     |        |
+| Detengo un worker con terminate.                  |     |        |
+| Sé por qué el worker no puede usar document.      |     |        |
+
+</details>
 
 > 📌 **AQUÍ SE PEGAN LOS BLOQUES NUEVOS.** Pegue el bloque de cada clase (desde `<details>` hasta `</details>`) justo **arriba** de este aviso. El aviso queda siempre al final de la sección.
 
